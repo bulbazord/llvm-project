@@ -1,5 +1,6 @@
 #if os(anyAppleOS)
 public typealias Host = HostDarwin
+public typealias Stream = StreamDarwin
 #else
 #error("Unsupported host")
 #endif
