@@ -1,0 +1,2 @@
+struct StreamDarwin: Stream, ~Copyable {
+}

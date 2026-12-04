@@ -1,5 +1,6 @@
 import debugserverCore
 import debugserverHost
+import debugserverServer
 
 struct GDBServerCommand: Subcommand {
   static let helpText = """
@@ -78,5 +79,9 @@ struct GDBServerCommand: Subcommand {
         }
       }
     }
+
+    let connection = Connection(.fileDescriptor(fd))
+
+    let gdbServer = GDBServer(connection)
   }
 }
