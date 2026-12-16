@@ -2,6 +2,7 @@ set(host_sources
   Host.swift
   SessionIsolationError.swift
   Stream.swift
+  StreamError.swift
 )
 
 if(APPLE)
